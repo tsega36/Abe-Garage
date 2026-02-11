@@ -1,0 +1,9 @@
+/* Global styles only */
+body {
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont;
+  background-color: #f5f7fa;
+}
